@@ -1,0 +1,6 @@
+{
+  "name": "iOS Photo Editor",
+  "description": "Premium iOS-style photo editing app with layers, filters, masking tools, background blur, undo/redo, high-quality export, and offline/cloud sync options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
